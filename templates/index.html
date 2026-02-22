@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartLoan | Apply Loan</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="top-bar">SmartLoan – Instant Loan Provider</div>
+
+<div class="container">
+  <div class="card">
+
+    <h2>Loan Application Form</h2>
+
+    <!-- ===== Education ===== -->
+    <label>Education</label>
+    <select id="education">
+      <option value="graduate">Graduate</option>
+      <option value="not graduate">Not Graduate</option>
+    </select>
+
+    <label>No. of Dependents</label>
+    <select id="dependents">
+      <option value="0">0</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+    </select>
+
+    <!-- ===== Employment ===== -->
+    <label>Employment Type</label>
+    <select id="employment">
+      <option value="yes">Self Employed</option>
+      <option value="no">Salaried</option>
+    </select>
+
+    <!-- ===== Financial ===== -->
+    <label>Annual Income</label>
+    <select id="income">
+      <option value="200000">Below 2 Lakh</option>
+      <option value="500000">2 – 5 Lakh</option>
+      <option value="1000000">5 – 10 Lakh</option>
+    </select>
+
+    <label>Loan Amount</label>
+    <select id="loan_amount">
+      <option value="200000">2 Lakh</option>
+      <option value="500000">5 Lakh</option>
+      <option value="1000000">10 Lakh</option>
+    </select>
+
+    <label>Loan Tenure (Years)</label>
+    <select id="loan_term">
+      <option value="5">5</option>
+      <option value="10">10</option>
+      <option value="15">15</option>
+    </select>
+
+    <label>Credit Score</label>
+    <select id="credit_score">
+      <option value="650">650+</option>
+      <option value="700">700+</option>
+      <option value="750">750+</option>
+    </select>
+
+    <label>Total Assets</label>
+    <select id="assets">
+      <option value="200000">2 Lakh</option>
+      <option value="500000">5 Lakh</option>
+      <option value="1000000">10 Lakh</option>
+    </select>
+
+    <!-- ===== Documents ===== -->
+    <label>Upload Documents (PAN / Aadhaar / Photo)</label>
+    <input type="file" id="document" accept=".pdf,.jpg,.png">
+
+    <!-- ===== BUTTON ===== -->
+    <button type="button" onclick="predictLoan()">Apply Loan</button>
+
+
+    <!-- ===== LOADER + RESULT ===== -->
+    <div id="loader" class="loader" style="display:none;"></div>
+    <div id="result"></div>
+
+  </div>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
